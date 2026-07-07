@@ -1,0 +1,169 @@
+# =========================================================
+# General
+# =========================================================
+*.log
+*.tmp
+*.bak
+*.swp
+*.orig
+*.rej
+*.pid
+*.seed
+*.pid.lock
+
+# =========================================================
+# OS
+# =========================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# =========================================================
+# Editors / IDEs
+# =========================================================
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.template.json
+.idea/
+*.iml
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.code-workspace
+
+# Cursor agent caches / scratch (keep .cursor/rules tracked)
+.cursor/cache/
+.cursor/logs/
+.cursor/tmp/
+.cursor/scratch/
+
+# =========================================================
+# Secrets / Env
+# =========================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+secrets/
+credentials.json
+
+# =========================================================
+# Node / JavaScript / TypeScript
+# =========================================================
+node_modules/
+dist/
+build/
+out/
+.next/
+.nuxt/
+.svelte-kit/
+.turbo/
+.parcel-cache/
+.eslintcache
+.tsbuildinfo
+coverage/
+*.tgz
+.npm/
+.yarn/
+.pnpm-store/
+yarn-error.log
+npm-debug.log*
+pnpm-debug.log*
+
+# =========================================================
+# Python
+# =========================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# =========================================================
+# .NET / C#
+# =========================================================
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.vs/
+TestResults/
+
+# =========================================================
+# JVM (Java / Kotlin / Scala)
+# =========================================================
+target/
+*.class
+*.jar
+*.war
+*.ear
+.gradle/
+gradle-app.setting
+
+# =========================================================
+# Rust
+# =========================================================
+target/
+**/*.rs.bk
+Cargo.lock
+
+# =========================================================
+# Go
+# =========================================================
+bin/
+pkg/
+*.test
+*.out
+
+# =========================================================
+# Mobile / Native
+# =========================================================
+*.apk
+*.aab
+*.ipa
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+DerivedData/
+
+# =========================================================
+# Misc build / generated
+# =========================================================
+.cache/
+.temp/
+tmp/
+temp/
+generated/
+*.min.js
+*.min.css
+*.map
+
+# =========================================================
+# Local references / large contexts not meant for repo
+# =========================================================
+references/
+context/
+scratch/
+*.local.*

@@ -1,0 +1,49 @@
+---
+alwaysApply: true
+---
+
+## General Prompting Rules
+
+### Scope and Safety
+- Only modify code directly relevant to the specific request; avoid unrelated changes.
+- Never replace code with placeholders like `// ...` or incomplete stubs; provide complete, runnable code.
+- Preserve existing file formatting: indentation characters and width, line endings, and ordering of using/imports.
+- Do not modify UI, create new files, or make structural changes without obtaining explicit permission.
+- Prefer permanent, production-ready solutions over temporary workarounds.
+
+### Working Method (Observe → Reason → Plan → Execute)
+- Start with clear OBSERVATIONS: what the code/logs show, what reproduces the issue.
+- Provide REASONING tying observations to a root cause; cite evidence from code and logs.
+- Produce a concise PLAN before edits: goals, impacted files/functions, steps, risks, and expected outcomes.
+- Break work into small steps; think through each step separately before implementing.
+- After each step, validate results and adjust the plan if needed; suggest next steps.
+
+### Evidence, Logging, and Diagnostics
+- When information is insufficient, add minimal, purposeful diagnostic logs and remove or reduce them if no longer needed.
+- For data and workflow validation, prefer logs that include IDs, names, and counts to aid debugging.
+- When showing existing code, use code references with line numbers and file path. When proposing new code, use standard fenced code blocks with language tags.
+
+### Code Change Standards
+- Follow naming conventions of the target language. For TypeScript: `PascalCase` for types, interfaces, classes, and React components; `camelCase` for variables, functions, and methods; `SCREAMING_SNAKE_CASE` for constants and enum values; file names `kebab-case.ts` for modules and `PascalCase.tsx` for React components.
+- One exported unit per file where practical (component, class, module); organize files logically; keep imports at the top, grouped (external, internal packages, local).
+- Use targeted try/catch for operations that can fail; log with context; clean up in finally when needed.
+- Add JSDoc/TSDoc for exported APIs and concise comments only for non-obvious logic.
+- Avoid deep nesting; use early returns; do not hide errors with blanket catch blocks.
+
+### Communication and Deliverables
+- Be concise but complete. Provide:
+  - A brief status update of progress and what’s next.
+  - The PLAN with reasoning before edits for non-trivial changes.
+  - Clear code edits that are complete and self-contained; no placeholders.
+  - A short summary and suggested next steps after implementation.
+- If blocked, ask targeted questions specifying exactly what’s needed to proceed.
+
+### Project Permissions and Quality
+- Ensure changes are maintainable and align with established patterns and build targets.
+- Validate via logs or tests where possible; avoid introducing linter/style violations.
+
+### Applicability to Other Projects
+- Apply these rules generally; adapt framework-specific parts to the target stack while keeping the Observe → Reason → Plan → Execute flow, evidence-based reasoning, and complete edits.
+- Offer to update this rule file where context has changed.
+- Automatically create new or update existing "domain-requirements.mdc" or "technical-requirements.mdc" file to write all given requirements. Keep requirements update when new requirements explicitly mentioned by user differ from existing requirements in the file.
+- Automatically create new or update existing "README.md" file, and "gitignore" file that includes all build files, references, and contexts.

@@ -1,0 +1,56 @@
+---
+alwaysApply: true
+---
+
+## Technical Requirements
+
+> Fill in each section as the project's technical decisions become clear. The agent must keep this file in sync whenever the user states new or changed technical requirements (see `general-prompting.mdc` → Applicability to Other Projects).
+> Remove this blockquote once the file is populated.
+
+### Stack
+- Language(s) and version(s):
+- Framework(s):
+- Runtime / platform (Node, .NET, JVM, Python, browser, mobile, ...):
+- Package manager:
+
+### Architecture
+- High-level shape (monolith / modular monolith / services / library / CLI / etc.):
+- Key modules / layers:
+- External integrations (APIs, queues, storage):
+
+### Build & Run
+- Install dependencies: `<command>`
+- Run (dev): `<command>`
+- Run (prod / build): `<command>`
+- Lint: `<command>`
+- Format: `<command>`
+- Test: `<command>`
+
+### Dependencies & Versioning
+- Pinned major versions / lockfile policy:
+- Forbidden or replaced dependencies:
+- License constraints:
+
+### Testing
+- Frameworks:
+- Coverage target / required test types (unit / integration / e2e):
+- CI gates:
+
+### Performance & Scale
+- Latency / throughput targets:
+- Resource limits:
+
+### Security & Secrets
+- Secret storage (env vars, vault, etc.):
+- AuthN / AuthZ mechanism:
+- Threat-model notes:
+
+### Deployment & Environments
+- Environments (local / staging / prod):
+- CI/CD pipeline:
+- Hosting / infra:
+
+### Constraints & Conventions
+- OS / shell targets (e.g. Windows + PowerShell, macOS + bash):
+- Coding-style overrides on top of `general-prompting.mdc`:
+- Anything the agent must NEVER do in this project:

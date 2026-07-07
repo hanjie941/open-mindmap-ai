@@ -1,0 +1,36 @@
+---
+alwaysApply: true
+---
+
+## Domain Requirements
+
+> Fill in each section as the project's domain becomes clear. The agent must keep this file in sync whenever the user states new or changed domain requirements (see `general-prompting.mdc` → Applicability to Other Projects).
+> Remove this blockquote once the file is populated.
+
+### Purpose
+- What problem does this project solve?
+- What is the primary outcome for the user / business?
+
+### Users & Stakeholders
+- Primary users (roles, context of use):
+- Secondary users / stakeholders:
+
+### Core Domain Entities
+- Entity: short definition, key attributes, relationships.
+- Entity: ...
+
+### Business Rules & Invariants
+- Rule: condition → expected behaviour. Cite source if applicable.
+- Rule: ...
+
+### Workflows / Use Cases
+- Use case: actor → trigger → steps → outcome.
+- Use case: ...
+
+### Non-Functional Domain Requirements
+- Compliance / regulatory (e.g. GDPR, HIPAA, PCI):
+- Data retention / auditability:
+- Localization / accessibility:
+
+### Out of Scope
+- Explicitly NOT part of this project:
